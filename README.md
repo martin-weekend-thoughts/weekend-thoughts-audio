@@ -10,7 +10,6 @@ These recordings are shared for personal listening. If you wish to share them wi
 
 这些录音仅供个人收听。如您愿意与亲友分享，请**仅转发官方网站链接**，而不要直接复制、修改或转发录音文件。感谢您对原创内容的尊重与支持。
 
-[Contact: Please use the official website.](https://www.martin-weekend-thoughts.com/home)
 
 A little something each weekend — interesting and useful things to read, think about, smile about, and perhaps share with someone you care about.
 每个周末，一点有趣又实用的小分享——读一读，想一想，笑一笑，也许还可以转给您关心的人。
